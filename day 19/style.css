@@ -1,0 +1,44 @@
+
+*{box-sizing: border-box;}
+body{background-color: #073030;margin: 0;}
+.logo{align-items: center; width: 50px;}
+.img-contact{width: 50px;height: 50px;border-radius: 15px;
+margin: 3px; padding: 5px;}
+.title{color: white;text-align: center;}
+.top-nav a{color: white;}
+.top-nav{display: flex;justify-content: center;gap: 10px;
+align-items:center;text-decoration: none;padding-bottom: 12px;
+background-color: #073030;flex-direction: column
+;position: sticky;top:0;z-index: 100;}
+.top-nav a{text-decoration: none;padding: 8px 10px;}
+.hero{background-color: aqua;border-radius: 10px;
+font-size: bold; padding: 10px;color: rgb(1, 43, 43);
+text-align: center;}
+.hero p{color: #073030;font-size: 20px;line-height: 1.5;
+margin-bottom:25px ;}
+.hero h1{color: rgb(112, 3, 3);align-items: center;}
+footer a{position: fixed;bottom: 10px;right: 10px;font-size: bold;
+text-decoration: none;border-radius:10px ;background-color: aqua;
+margin: 10px;padding: 10px;color: rgb(3, 43, 46);}
+footer p{color: rgb(233, 123, 160);}
+h2{color: white;font-size: xx-large;}
+p{color: rgb(106, 202, 138);}
+.card img{width: 100%;height: 200px;object-fit: cover;margin: 4px;
+border-radius: 10px;grid-template-columns: auto;}
+.card img{grid-column:span 1 ;}
+section a{text-decoration: none;}
+form input{border-radius: 9px;width: 50%;}
+form button{border-radius: 9px;}
+form label{color: rgb(76, 153, 110);}
+button:hover{background-color: blue;transform: translate(-2px);
+border-radius: 10px;}
+nav a:hover{background-color: rgb(76, 146, 146);
+ transform: translate(-2px);border-radius: 15px;}
+ footer a:hover{background-color: blanchedalmond;}
+ .gallery{display:grid;grid-template-columns: 1fr;gap:15px;}
+ /*tablet and up*/
+ @media(min-width:768px){.top-nav{flex-direction: row;}}
+ .gallery{grid-template-columns: repeat(2,1fr);}
+ /*desktop*/
+ @media(min-width:1024px){.gallery{grid-template-columns:
+     repeat(3,1fr);}}
